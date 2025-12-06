@@ -1,0 +1,35 @@
+#  Firewall Rules Manager (Linux) : Encours
+
+Ce projet propose un script complet permettant de gérer automatiquement des règles de firewall (**iptables** ou **nftables**) pour :
+
+- bloquer une adresse IP
+- fermer un port
+- autoriser un service
+- lister les règles actives
+- générer un fichier de configuration permanent
+
+---
+
+## Objectif
+Automatiser la gestion d’un firewall Linux comme dans un **vrai environnement entreprise**.
+
+---
+
+## Fonctionnalités
+- Blocklist IP
+- Ouverture / fermeture de ports (SSH, HTTP…)
+- Mode sécurité renforcée
+- Restauration automatique après reboot
+- Logging des actions
+
+---
+
+##  Compétences démontrées
+- Sécurité réseau (Linux)
+- Notions firewall / ports / protocoles
+- Scripting (Bash ou Python)
+- Administration système
+
+---
+
+##  Exemple d'utilisation
